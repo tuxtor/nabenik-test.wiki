@@ -18,7 +18,7 @@ Para completar la prueba se deben realizar las siguientes tareas y modificacione
 
 Posteriormente:
 
-1. Escriba una aplicación Web con AngularJS 1.0, que permita ingresar los parametros y muestre el resultado. La aplicación debe generarse respetando la estructura de proyectos war
+1. Escriba una aplicación Web con AngularJS 1.x, que permita ingresar los parametros y muestre el resultado. La aplicación debe generarse respetando la estructura de proyectos war
 2. Escriba una aplicación Android que permita ingresar los parametros y muestre el resultado.
 
 Y por ultimo:
