@@ -17,9 +17,11 @@ Para completar la prueba se deben realizar las siguientes tareas y modificacione
 4. Si el md5 no coincide entregar una cantidad arbitraria de números enteros menores que 50 (a implementar con Java 8)
 
 Posteriormente:
+
 1. Escriba una aplicación Web con AngularJS 1.0, que permita ingresar los parametros y muestre el resultado. La aplicación debe generarse respetando la estructura de proyectos war
 2. Escriba una aplicación Android que permita ingresar los parametros y muestre el resultado.
 
 Y por ultimo:
+
 1. Respetando las caracteristicas de [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/) genere un feature denominado "test"
 2. Envie un pull request con su solución, incluya en el README del proyecto una URL a su repositorio con la aplicación Android
