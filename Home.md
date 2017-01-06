@@ -25,3 +25,5 @@ Y por ultimo:
 
 1. Respetando las caracteristicas de [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/) genere un feature denominado "test"
 2. Envie un pull request con su solución, incluya en el README del proyecto una URL a su repositorio con la aplicación Android
+
+**Para cualquier duda comunicarse a vorozco@nabenik.com**
